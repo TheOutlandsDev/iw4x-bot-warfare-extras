@@ -2,6 +2,15 @@
 
 Original local additions for the fingerprinted IW4 Bot Warfare 2.3.0 source baseline: stable bot personalities, bounded map-learning heuristics, a Q3-style aggression/strafe preset, paced chat replies, and team communication hooks. This folder also contains an independent Python learning-file trainer and the `randomPUB.cfg` / `pub_lobby_bots.cfg` presets.
 
+Suggestions, setup questions, bug reports and improvements are welcome. Tell us
+what you tried, what you expected, and what would make the mod more useful or
+enjoyable. You do not need to write code to contribute.
+
+Start with the [command reference](COMMANDS.md), [FAQ and troubleshooting](docs/FAQ.md),
+[roadmap and ideas](docs/ROADMAP.md), and [contribution guide](CONTRIBUTING.md).
+Use the repository's Issues tab for a bug report or suggestion; the forms help
+collect useful details without requesting private logs or player data.
+
 The MIT license covers the original extensions/tools/presets/documentation. Bot Warfare retains INeedGames / ineedbots authorship and its upstream custom permission/credit terms. Read [UPSTREAM_NOTICE.md](UPSTREAM_NOTICE.md) before distributing a generated IWD. The generated IWD combines both sets of terms; it cannot be advertised as wholly MIT.
 
 No upstream IWD, complete upstream GSC implementation, waypoints, game files, demos, live logs, or learned player data are bundled. Obtain Bot Warfare separately from [ineedbots/iw4_bot_warfare](https://github.com/ineedbots/iw4_bot_warfare). Historical [iw4x/iw4x-bot-warfare](https://github.com/iw4x/iw4x-bot-warfare) links may redirect there. IW4x is a separate dependency available from [iw4x.dev](https://iw4x.dev/).

@@ -89,8 +89,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7112,
-      "sha256": "3c93390298e01bbb8c23bc9d6005e6e31d9148253875d859dde3b14f9b26ab0c"
+      "bytes": 7657,
+      "sha256": "22327ddff06c90b15e3dfef511439b2506ba7dd052f3ff28f89b3c4a9420a588"
     },
     {
       "path": "tests/test_tools.py",
