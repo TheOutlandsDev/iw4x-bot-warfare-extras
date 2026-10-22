@@ -1,0 +1,18 @@
+name: Source checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Verify reviewed source inventory
+        run: python -B tools/verify_source_release.py
+      - name: Check trainer and reconstruction tools with synthetic data
+        run: python -B -m unittest discover -s tests -v

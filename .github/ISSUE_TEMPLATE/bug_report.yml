@@ -1,0 +1,73 @@
+name: Bug report or setup problem
+description: Report a tool error, rejected baseline, documentation problem, or observed game behavior.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell me what you tried and what happened. Read README.md, COMMANDS.md, and docs/FAQ.md first.
+        This is the later local 2026 customization, not a verified copy of the 2025 tutorial revision.
+        Offline Python checks do not establish GSC compilation or gameplay compatibility.
+        Do not attach game/upstream archives, whole logs, profiles, demos, learned captures, player IDs, or private addresses.
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where does the problem occur?
+      options:
+        - Baseline verification
+        - Building a new IWD
+        - Learning-file trainer
+        - Installing or starting the mod
+        - In a match
+        - Commands or documentation
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions and setup
+      description: Repository commit/tag, operating system, Python version, and affected tool. For game issues, include IW4x build and the separately obtained Bot Warfare source/version.
+      placeholder: Use placeholders for personal paths. A version label alone does not prove that the 14 baseline payload fingerprints match.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact command or short action sequence. If verification rejected a baseline, include the rejected payload name and error; keep the checks intact.
+      placeholder: |
+        1. Run ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected and actual result
+      description: Describe the difference and the first relevant error. Separate what you observed from your suspected cause.
+    validations:
+      required: true
+  - type: textarea
+    id: match_setup
+    attributes:
+      label: Match or capture details, if relevant
+      description: Map, game mode, bot/player counts, preset and changed dvars. Say whether the issue happens with a clean upstream baseline or only with these additions. For training, note --add-existing or --use-game-log without uploading real captures.
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Small redacted example or observation
+      description: A short redacted error excerpt or synthetic event CSV is useful. Do not paste whole logs, identifiers, private paths, network details, profiles, or full upstream scripts.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked the current instructions and existing issues.
+          required: true
+        - label: I removed personal data and did not attach game files, a complete upstream IWD, profiles, whole logs, demos, or learned player data.
+          required: true

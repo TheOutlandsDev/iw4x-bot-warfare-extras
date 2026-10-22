@@ -1,0 +1,61 @@
+name: Suggestion or setup feedback
+description: Propose a feature, preset, compatibility target, or clearer instructions.
+title: "[Suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feature ideas and practical setup feedback are welcome. Explain the problem first and give a concrete example.
+        See docs/ROADMAP.md for the current direction. Suggestions are discussion starters, not a release commitment.
+        Keep player data, profiles, captures, whole logs, game files, and full upstream source out of the issue.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Setup or documentation
+        - Presets or difficulty
+        - Personality or bot behavior
+        - Chat or team communication
+        - Learning files or trainer
+        - A specific upstream baseline or IW4x build
+        - Build tools or diagnostics
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation and why the current behavior or instructions get in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested change
+      description: Describe the result you want. Include proposed defaults or dvars if you have them. A question or rough idea is fine.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Setup and success criteria
+      description: Relevant tool/dependency versions, map/mode, preset, or a small example. What would show that the change helped? For a compatibility request, identify the separate upstream source/build rather than only saying latest.
+    validations:
+      required: false
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Tradeoffs or alternatives
+      description: Consider bot difficulty, chat volume, CPU use, file writes, and compatibility. Learning is currently rules and bounded biases, not a trained model or cloud AI feature.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked the FAQ, roadmap, and existing issues for this idea.
+          required: true
+        - label: I removed private data and did not attach game/upstream archives, profiles, whole logs, demos, or learned player data.
+          required: true

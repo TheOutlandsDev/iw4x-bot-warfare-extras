@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 87,
+      "sha256": "e38a20af2894227ad4804dff6ec5c41947fdf4c4eac96a2faa5190dc15a22539"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "bytes": 3155,
+      "sha256": "3642f620c96a7aaa75d48abaf268abfb49283c1e7c43fa1d0df3bce99519adc1"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "bytes": 27,
+      "sha256": "13064e7bea658e01e718b414fbb7b3b244f36411fe25ee2055c151f7b534547a"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/suggestion.yml",
+      "bytes": 2478,
+      "sha256": "89f1926b03139745776dd924823a30bb0cbf28e0b8a22d021a356204340b6b05"
+    },
+    {
+      "path": ".github/workflows/source-checks.yml",
+      "bytes": 530,
+      "sha256": "3054a72cf980b597145e817eddb4cc53502d556f9d74e678862c682f717df55d"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 134,
+      "sha256": "f4e971d73f30ccb661b193c6195b4f7281ff22d6bbe0974782edc5e7823448b6"
+    },
+    {
+      "path": "COMMANDS.md",
+      "bytes": 8531,
+      "sha256": "a5d05f7dde4083339ea897644594084c046d077df0a38fc66ba1edb71ffbd263"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 6042,
+      "sha256": "baa9d0c0c94df0ad7ec24f8812523f76a67a0b90716895fd70b80a8fb553fbc4"
+    },
+    {
+      "path": "docs/FAQ.md",
+      "bytes": 9277,
+      "sha256": "211313cc10cd1ee75bf4ee349e2c93bccc3ae9b23eb4369e9967de2772a39535"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "bytes": 4184,
+      "sha256": "99ddb8fb0ba0887f9afe1cb05fa97dd41eb2f249c05150436992c33f18bd5b20"
+    },
+    {
+      "path": "extensions/_bot_chat_extensions.gsc",
+      "bytes": 34072,
+      "sha256": "41eb50f193a9d80f33a0526b202c5a09f046547c83d78ac45cab91ab9c657a2c"
+    },
+    {
+      "path": "extensions/_bot_script_extensions.gsc",
+      "bytes": 34793,
+      "sha256": "ec7fd4d62293d3f4200b1ce41067f40ee479f69ccf645963572e46e2684c98c9"
+    },
+    {
+      "path": "extensions/extension-delta.json",
+      "bytes": 102870,
+      "sha256": "6257b740a305082f429dfd7b793675ce9948698fb364b199206ff99d57a8f914"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1104,
+      "sha256": "865b2b98e99ebe5f268452428ff664f59904ea0b82e8dabb93cb49b485b9e4b7"
+    },
+    {
+      "path": "presets/pub_lobby_bots.cfg",
+      "bytes": 269,
+      "sha256": "f79d58b2c8bf57a31ccf82fe898b61201a539ed19f5d4416b033d030611b0c56"
+    },
+    {
+      "path": "presets/randomPUB.cfg",
+      "bytes": 3359,
+      "sha256": "bb274a94f0f190670d2a57006862afe6460fafc563b96db4cf801b9cb64f8ea5"
+    },
+    {
+      "path": "PUBLICATION.md",
+      "bytes": 2403,
+      "sha256": "c43e9bd76e82b21b5a71183abd6d122ec7b47ec4b05c0620e8e999d12fe73234"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7112,
+      "sha256": "3c93390298e01bbb8c23bc9d6005e6e31d9148253875d859dde3b14f9b26ab0c"
+    },
+    {
+      "path": "tests/test_tools.py",
+      "bytes": 13888,
+      "sha256": "9888a3e1fda0ef05082f68d57738c99692cd4c82b620aa7740858194d4fb7ab5"
+    },
+    {
+      "path": "tools/build_custom_iwd.py",
+      "bytes": 8785,
+      "sha256": "96d61fd490f8593f85a4eb1a32a3921d6e91f14069cc05ee8dfc197c0667841e"
+    },
+    {
+      "path": "tools/train_bot_learning.py",
+      "bytes": 12400,
+      "sha256": "951751b23fc52c55131f696fe3f8f25f79f255da9cdcdd5b26d793964eab426e"
+    },
+    {
+      "path": "tools/verify_source_release.py",
+      "bytes": 5235,
+      "sha256": "2efb4d54464e623e8a2f2cf33bc21c5c5d83698edae6983161e37755a68255fa"
+    },
+    {
+      "path": "UPSTREAM_NOTICE.md",
+      "bytes": 1056,
+      "sha256": "7c5472597bc69f1bb774d192a0e729ca6435d45be2ee49d3cc775c4a75d3bc76"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 2664,
+      "sha256": "ed940672832df629b3e35add1f7dbe7fe4a0af69bab6d6727abc2d59b923bed7"
+    }
+  ]
+}

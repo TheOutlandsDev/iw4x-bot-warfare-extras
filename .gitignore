@@ -1,0 +1,13 @@
+__pycache__/
+.validation/
+*.pyc
+*.iwd
+*.zip
+*.dm_*
+logs/
+demos/
+learning/
+build/
+generated-learning/
+capture-copy/
+*.csv
