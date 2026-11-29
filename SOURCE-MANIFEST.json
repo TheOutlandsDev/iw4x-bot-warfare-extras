@@ -24,8 +24,8 @@
     },
     {
       "path": ".github/workflows/source-checks.yml",
-      "bytes": 530,
-      "sha256": "3054a72cf980b597145e817eddb4cc53502d556f9d74e678862c682f717df55d"
+      "bytes": 604,
+      "sha256": "9aae5e1ad6564d3e57f820a9473a12636efd3e9051cc61eebbeb21cc6e9068a2"
     },
     {
       "path": ".gitignore",
@@ -109,8 +109,8 @@
     },
     {
       "path": "tools/verify_source_release.py",
-      "bytes": 5235,
-      "sha256": "2efb4d54464e623e8a2f2cf33bc21c5c5d83698edae6983161e37755a68255fa"
+      "bytes": 5382,
+      "sha256": "361d57a596d1e87703ba53299338fef23ae0d26bb0ab05775e6f40c4103219a5"
     },
     {
       "path": "UPSTREAM_NOTICE.md",
