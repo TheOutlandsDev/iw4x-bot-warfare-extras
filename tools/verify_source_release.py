@@ -7,7 +7,7 @@ import hashlib
 import ipaddress
 import json
 import re
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "SOURCE-MANIFEST.json"
@@ -40,7 +40,8 @@ def files(root: Path) -> list[Path]:
                 selected.append(path)
 
     visit(root)
-    return sorted(selected)
+    # Preserve the published Windows inventory order on every platform.
+    return sorted(selected, key=lambda path: PureWindowsPath(path.relative_to(root)))
 
 
 def inspect(root: Path) -> list[dict]:
